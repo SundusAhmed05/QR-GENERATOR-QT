@@ -3,7 +3,7 @@ import qrcode
 
 def generate_qr_code(text):
     qr_image = qrcode.make(text)
-    qr_image.save("qr_code.png")
+    qr_image.save("assets/qr_code.png")
     return "assets/qr_code.png"
 
 
